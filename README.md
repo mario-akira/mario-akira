@@ -1,16 +1,17 @@
-### Olá 👋
+### Hi 👋
 
-Meu nome é Mario Akira!
+My name is Mario Akira!
 
-- 🔭 Atualmente eu sou desenvolvedor de firmware(Verilog, VHDL, FPGA, SoC ...)
-- :pushpin: São Carlos, Brasil
-- 🎓 Formado em Engenharia Elétrica na UFSCar e mestrando no ICMC-USP
-- 📫 Meu contato online: mariosanti30@outlook.com
-- ⚡ Fato Curioso: Gosto de automobilismo
+- 🔭 I'm currently a firmware developer (Verilog, VHDL, FPGA, SoC ...)
+- :pushpin: São Carlos, Brazil
+- 🎓 **B.S. in Electrical Engineering – UFSCar:** focused on control and simulation of electric vehicles, with embedded development on STM32
+- 🧠 **Master's student at ICMC-USP:** working on embedded AI, focused on model quantization for microcontrollers and hardware accelerator design
+- 📫 How to reach me: mariosanti30@outlook.com
+- ⚡ Fun fact: I'm into motorsport
 
 <h3 align="left">Social Media:</h3>
 <p align="left">
-<a href="www.linkedin.com/in/mario-akira-de-santi/" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="elainececiliagatto" height="30" width="40" /></a>
+<a href="https://www.linkedin.com/in/mario-akira-de-santi/" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="elainececiliagatto" height="30" width="40" /></a>
 <a href="https://x.com/marioakira308" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/twitter.svg" alt="cissagatto" height="30" width="40" /></a>
 <a href="https://www.youtube.com/@marioakira9640" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/youtube.svg" alt="ucadow7a1shwwwyepjlto1cg" height="30" width="40" /></a>
 
@@ -23,7 +24,7 @@ Meu nome é Mario Akira!
 <a href="https://en.wikipedia.org/wiki/VHDL" target="_blank"> <img src="https://uxwing.com/wp-content/themes/uxwing/download/web-app-development/vhdl-code-file-icon.png" alt="python" width="40" height="40"/> </a>
 <a href="https://www.latex-project.org/" target="_blank"> <img src="https://uxwing.com/wp-content/themes/uxwing/download/brands-and-social-media/overleaf-latex-editor-icon.png" alt="latex" width="40" height="40"/> </a> 
 <a href="https://cplusplus.com/" target="_blank"> <img src="https://uxwing.com/wp-content/themes/uxwing/download/file-and-folder-type/c-plus-plus-icon.png" alt="fortran" width="40" height="40"/> </a>
-<a href="https://dotnet.microsoft.com/pt-br/languages/csharp" target="_blank"> <img src="https://uxwing.com/wp-content/themes/uxwing/download/brands-and-social-media/c-sharp-programming-language-icon.png" width="40" height="40"/> </a>
+<a href="https://dotnet.microsoft.com/en-us/languages/csharp" target="_blank"> <img src="https://uxwing.com/wp-content/themes/uxwing/download/brands-and-social-media/c-sharp-programming-language-icon.png" width="40" height="40"/> </a>
 <a href="https://www.mathworks.com/?s_tid=gn_logo" target="_blank"> <img src="https://upload.wikimedia.org/wikipedia/commons/4/4b/Matlab_icon.png?20231222215141" alt="latex" width="40" height="40"/> </a> 
 
 <h3 align="left">Tools:</h3><table>
@@ -36,7 +37,4 @@ Meu nome é Mario Akira!
 <a href="https://www.st.com/en/development-tools/stm32-ides.html" target="_blank"> <img src="https://companieslogo.com/img/orig/STM-4f4a0bab.png?t=1720244494" alt="stm" width="40" height="40"/> </a> 
 <a href="https://www.spyder-ide.org/" target="_blank"> <img src="https://docs.spyder-ide.org/current/_static/spyder_logo.svg" alt="stm" width="60" height="40"/> </a> 
 <a href="https://www.mathworks.com/?s_tid=gn_logo" target="_blank"> <img src="https://upload.wikimedia.org/wikipedia/commons/4/4b/Matlab_icon.png?20231222215141" alt="mathematica" width="40" height="40"/> </a> 
-<a href="https://code.visualstudio.com/" target="_blank"> <img src="https://uxwing.com/wp-content/themes/uxwing/download/brands-and-social-media/visual-studio-code-icon.png" alt="mathematica" width="40" height="40"/> </a> 
-
-
-
+<a href="https://code.visualstudio.com/" target="_blank"> <img src="https://uxwing.com/wp-content/themes/uxwing/download/brands-and-social-media/visual-studio-code-icon.png" alt="mathematica" width="40" height="40"/> </a>
