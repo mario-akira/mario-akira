@@ -4,8 +4,8 @@ My name is Mario Akira!
 
 - 🔭 I'm currently a firmware developer (Verilog, VHDL, FPGA, SoC ...)
 - :pushpin: São Carlos, Brazil
-- 🎓 **B.S. in Electrical Engineering – UFSCar:** focused on control and simulation of electric vehicles, with embedded development on STM32
-- 🧠 **Master's student at ICMC-USP:** working on embedded AI, focused on model quantization for microcontrollers and hardware accelerator design
+- 🎓 **B.S. in Electrical Engineering – UFSCar:** focused on control and simulation of electric vehicles
+- 🧠 **Master's student at ICMC-USP:** working on embedded AI, focused on model quantization for embedded systens and hardware accelerator design
 - 📫 How to reach me: mariosanti30@outlook.com
 - ⚡ Fun fact: I'm into motorsport
 
