@@ -2,7 +2,7 @@
 
 My name is Mario Akira!
 
-- 🔭 I'm currently a firmware developer (Verilog, VHDL, FPGA, SoC ...)
+- 🔭 I'm currently a firmware developer (Verilog, VHDL, C, FPGA, SoC ...)
 - :pushpin: São Carlos, Brazil
 - 🎓 **B.S. in Electrical Engineering – UFSCar:** focused on control and simulation of electric vehicles
 - 🧠 **Master's student at ICMC-USP:** working on embedded AI, focused on model quantization for embedded systens and hardware accelerator design
